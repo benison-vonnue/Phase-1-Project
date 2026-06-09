@@ -1,24 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Index Page</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Page</title>
+    <meta property="og:title" content="Lorem" />
+    <meta
+      property="og:description"
+      content="Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cum ab temporibus repellendus sit saepe explicabo facere, voluptatum rem. Dolore tempore fugit illum similique deleniti totam? Architecto velit commodi natus ipsa."
+    />
+    <meta property="og:image" content="https://picsum.photos/id/34/400/300" />
+  </head>
+  <body>
     <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="services.html">Sevices</a></li>
-                <li><a href="team.html">Team</a></li>
-                <li aria-current="page"><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Sevices</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li aria-current="page"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
     </header>
+    <!-- ​Contact (contact.html): full accessible contact form (name, email, phone, department select,​
+​message textarea, newsletter checkbox, submit button). Include an iframe Google Maps embed with​
+​title attribute. Add an address element for the physical address.​ -->
+    <main>
+      <h1>Contact Us</h1>
+      <section>
+        <h2>Fill Up! We will contact you right away</h2>
+        <form action="/" method="get">
+          <fieldset>
+            <div>
+              <label for="name-input">Name</label>
+              <p><input type="text" id="name-input" name="name-input" /></p>
+            </div>
+            <div>
+              <label for="email-input">Email</label>
+              <p><input type="email" name="email-input" id="email-input" /></p>
+            </div>
+            <div>
+              <label for="phone-input">Phone</label>
+              <p><input type="tel" name="phone-input" id="phone-input" /></p>
+            </div>
+            <div>
+              <label for="departament-input">Departament</label>
+              <p>
+                <input
+                  type="text"
+                  name="departament-input"
+                  id="departament-input"
+                  list="departaments"
+                />
+              </p>
+              <datalist id="departaments">
+                <option value="Engineering Dept."></option>
+                <option value="Operations Dept."></option>
+              </datalist>
+            </div>
+            <div>
+              <label for="message-area">Message</label>
+              <p>
+                <textarea name="message-area" id="message-area"></textarea>
+              </p>
+            </div>
+            <div>
+              <p>
+                <input
+                  type="checkbox"
+                  name="newsletter-input"
+                  id="newsletter-input"
+                />
+              </p>
+              <label for="newsletter-input">Subscribe to our newsletter</label>
+            </div>
+            <div>
+              <p>
+                <button type="submit">Submit</button>
+              </p>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+      <section>
+        <h2>Our Location</h2>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125218.54191373527!2d75.81081544999999!3d11.25556685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65938563d4747%3A0x32150641ca32ecab!2sKozhikode%2C%20Kerala!5e0!3m2!1sen!2sin!4v1780981241552!5m2!1sen!2sin"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Kozhikode"
+        ></iframe>
+        <address>
+            <p>Calicut, Kerala</p>
+        </address>
+      </section>
+    </main>
     <footer>
-        <p>&copy; 2026 Benison, Dev.</p>
+      <p>&copy; 2026 Benison, Dev.</p>
     </footer>
-</body>
+  </body>
 </html>
