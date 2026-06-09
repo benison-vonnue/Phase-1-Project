@@ -17,3 +17,21 @@ Used Following Sites as References to Build the Project -
 - [Lorem](https://www.lipsum.com/)
 - [Picsum](https://picsum.photos/)
 
+### [Link to Live Site](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/)
+
+### Screenshots
+
+#### Home Page
+![Home Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/Index.png)
+
+#### About Page
+![About Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/About.png)
+
+#### Services Page
+![Services Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/Services.png)
+
+#### Team Page
+![Team Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/Team.png)
+
+#### Contact Page
+![Contact Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/Contact.png)
