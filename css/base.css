@@ -23,6 +23,12 @@ a:hover {
   text-decoration: underline;
 }
 
+a:focus-visible {
+  color: var(--color-secondary);
+  text-decoration: underline;
+  border: 1px solid var(--color-secondary-400);
+}
+
 :root {
   --color-primary: #d6d6d6;
   --color-secondary: #a64ddb;
@@ -57,3 +63,11 @@ body {
 .mt-1\/2 {
   margin-top: 0.5em;
 }
+
+@keyframes fade-In{
+  from{
+    opacity: 0;
+    transform: translateY(10px)
+  }
+}
+

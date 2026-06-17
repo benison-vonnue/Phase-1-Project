@@ -214,12 +214,14 @@
   background-color: var(--color-primary);
 }
 
-.cta-content a:hover {
+.cta-content a:hover,
+.cta-content a:focus-visible {
   background-color: var(--color-secondary);
   color: var(--color-accent);
 }
 
-.cta-content a:hover span {
+.cta-content a:hover span,
+.cta-content a:focus-visible span {
   background-color: var(--color-accent);
 }
 
@@ -308,6 +310,11 @@
   color: var(--color-accent);
 }
 
+.submit-btn:focus-visible {
+  background-color: var(--color-secondary);
+  color: var(--color-accent);
+}
+
 @media (max-width: 480px) {
   .contact-form form fieldset {
     grid-template-columns: 1fr;
@@ -327,4 +334,19 @@
     justify-content: space-between;
     align-items: center;
   }
+}
+
+
+@media (prefers-reduced-motion: no-preference){
+  .about h1{
+    animation: fade-In 300ms ease-in 1;
+  }
+  .timeline h2{
+    animation: fade-In 300ms ease-in 1;
+  }
+  .timeline-card{
+    animation: fade-In 300ms ease-in 1;
+  }
+  
+
 }

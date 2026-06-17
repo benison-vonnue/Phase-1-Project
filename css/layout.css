@@ -49,3 +49,9 @@ footer {
   margin-bottom: 3rem;
   text-align: center;
 }
+
+@media(prefers-reduced-motion: no-preference){
+  .section h1, .section h2, .section h3{
+    animation: fade-In 300ms ease-in 1;
+  }
+}
