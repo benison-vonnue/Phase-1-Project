@@ -8,11 +8,32 @@
   padding: 0;
 }
 
+li {
+  list-style-type: none;
+}
+
+a {
+  color: var(--color-secondary-400);
+  text-decoration: none;
+  transition: 150ms;
+}
+
+a:hover {
+  color: var(--color-secondary);
+  text-decoration: underline;
+}
+
 :root {
   --color-primary: #d6d6d6;
   --color-secondary: #a64ddb;
   --color-secondary-400: #c35bff;
   --color-bg: #0c0c0c;
   --color-accent: #a5a5a5;
-  --font-bricolage: "Bricolage Grotesque"
+  --font-body: "Bricolage Grotesque";
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-primary);
 }

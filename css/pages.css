@@ -1,0 +1,165 @@
+/* Home Page */
+.hero {
+  background-image: url(https://picsum.photos/id/541/1440/900);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero > .overlay-1 {
+  width: 100%;
+  height: 20vh;
+  background-image: linear-gradient(var(--color-bg) 25%, transparent 100%);
+  position: absolute;
+  top: 0;
+}
+
+.hero > .overlay-2 {
+  width: 100%;
+  height: 20vh;
+  background-image: linear-gradient(transparent 50%, var(--color-bg) 100%);
+  position: absolute;
+  bottom: 0;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.feature-card {
+  border: var(--color-accent) solid 1px;
+  padding: 1em;
+  margin-top: 2rem;
+  margin-right: 10px;
+  border-radius: 6px;
+  transition: 300ms;
+}
+
+.feature-card > h3 {
+  height: 100px;
+  text-align: center;
+}
+
+.feature-card > p {
+  text-align: center;
+}
+
+.feature-card:hover {
+  border: var(--color-primary) solid 1px;
+  box-shadow: 5px 3px 15px var(--color-primary);
+}
+
+.testimonials-flexbox {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  border: var(--color-accent) solid 1px;
+  width: 30px;
+  min-width: 230px;
+  padding: 1em;
+  margin-top: 2rem;
+  margin-right: 10px;
+  border-radius: 6px;
+  transition: 300ms;
+}
+
+.testimonial-card:hover {
+  border: var(--color-primary) solid 1px;
+  box-shadow: 5px 3px 15px var(--color-primary);
+}
+
+@media(max-width:768px){
+    .features-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 480px){
+    .features-grid{
+        grid-template-columns: 1fr;
+    }
+    .testimonials-flexbox{
+        justify-content: center;
+    }
+}
+
+/* About Page */
+.about {
+  text-align: center;
+}
+.timeline {
+  margin-top: 2rem;
+}
+.timeline-container {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1rem;
+}
+.timeline-card {
+  display: grid;
+  align-items: flex-start;
+  grid-template-columns: 5rem 1rem 1fr;
+  gap: 30px;
+  text-align: left;
+}
+
+.timeline-card .timeline-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+}
+
+.timeline-card .dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+  flex-grow: 0;
+}
+
+.timeline-card .line {
+  flex-grow: 1;
+  margin: 8px 0;
+  width: 3px;
+  background-color: var(--color-primary);
+}
+
+.mission {
+  display: flex;
+  place-content: center;
+}
+
+.mission-quote {
+  border-left: 10px solid #ccc;
+  margin: 1.5em 10px;
+  padding: 0.5em 10px;
+  quotes: "\201C" "\201D" "\2018" "\2019";
+}
+.mission-quote:before {
+  color: #ccc;
+  content: open-quote;
+  font-size: 4em;
+  line-height: 0.1em;
+  margin-right: 0.25em;
+  vertical-align: -0.4em;
+}
+.mission-quote p {
+  display: inline;
+}
+
+.contact{
+    display: grid;
+    gap: 2em;
+}
