@@ -134,3 +134,13 @@ table > thead th {
   box-shadow: 0 0 5px 5px #a64ddb;
   translate: 0 -5px;
 }
+
+/* Contact Page */
+.contact-form fieldset > input:user-invalid, .contact-form fieldset > textarea:user-invalid{
+  border: red 1px solid;
+  color: red;
+}
+
+.contact-form fieldset > input:user-invalid::placeholder, .contact-form fieldset > textarea:user-invalid::placeholder{
+  color: red;
+}
