@@ -6,7 +6,7 @@ f​ooter, grid structure), components.css (cards, buttons, forms, badges), page
 ​274.​ Move your design system custom properties and type scale into base.css
 ​275.​ Commit: 'style: set up CSS architecture and design tokens'​ */
 
-@import url(base.css);
-@import url(layout.css);
-@import url(components.css);
-@import url(pages.css);
+@import url("base.css");
+@import url("layout.css");
+@import url("components.css");
+@import url("pages.css");

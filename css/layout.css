@@ -22,18 +22,19 @@ main {
   margin-right: auto;
 }
 
-@media (max-width: 1024px) {
+@media (width <= 1024px) {
   .section {
     width: 768px;
   }
 }
-@media (max-width: 768px) {
+
+@media (width <= 768px) {
   .section {
     width: 480px;
   }
 }
 
-@media (max-width: 480px) {
+@media (width <= 480px) {
   .section {
     width: 300px;
   }
@@ -52,6 +53,6 @@ footer {
 
 @media(prefers-reduced-motion: no-preference){
   .section h1, .section h2, .section h3{
-    animation: fade-In 300ms ease-in 1;
+    animation: fade-in 300ms ease-in 1;
   }
 }
