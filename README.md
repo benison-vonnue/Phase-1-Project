@@ -22,16 +22,16 @@ Used Following Sites as References to Build the Project -
 ### Screenshots
 
 #### Home Page
-![Home Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/Index.png)
+![Home Page](https://week2-project-css.netlify.app/images/Index.png)
 
 #### About Page
-![About Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/About.png)
+![About Page](https://week2-project-css.netlify.app/images/About.png)
 
 #### Services Page
-![Services Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/Services.png)
+![Services Page](https://week2-project-css.netlify.app/images/Services.png)
 
 #### Team Page
-![Team Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/Team.png)
+![Team Page](https://week2-project-css.netlify.app/images/Team.png)
 
 #### Contact Page
-![Contact Page](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/images/Contact.png)
+![Contact Page](https://week2-project-css.netlify.app/images/Contact.png)
