@@ -22,24 +22,25 @@ main {
   margin-right: auto;
 }
 
-@media(max-width: 1024px){
-    .section{
-        width: 768px;
-    }
+@media (max-width: 1024px) {
+  .section {
+    width: 768px;
+  }
 }
-@media(max-width: 768px){
-    .section{
-        width: 480px;
-    }
-}
-
-@media(max-width: 480px){
-    .section{
-        width: 300px;
-    }
+@media (max-width: 768px) {
+  .section {
+    width: 480px;
+  }
 }
 
-.section > h2 {
+@media (max-width: 480px) {
+  .section {
+    width: 300px;
+  }
+}
+
+.section > h2,
+.section > h1 {
   text-align: center;
 }
 
