@@ -17,7 +17,7 @@ Used Following Sites as References to Build the Project -
 - [Lorem](https://www.lipsum.com/)
 - [Picsum](https://picsum.photos/)
 
-### [Link to Live Site](https://benison-vonnue.github.io/Phase-1-Week-1-Day-5/)
+### [Link to Live Site](https://week2-project-css.netlify.app/)
 
 ### Screenshots
 
